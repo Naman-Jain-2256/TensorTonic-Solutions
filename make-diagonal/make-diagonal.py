@@ -7,8 +7,6 @@ def make_diagonal(v: list) -> np.ndarray:
     n = len(v)
     res = np.zeros((n,n), dtype=type(v[0]))
     for i in range(n):
-        for j in range(n):
-            if i == j:
-                res[i][j] = v[i]
+        res[i][i] = v[i]
 
     return res
