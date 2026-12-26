@@ -8,4 +8,4 @@ def euclidean_distance(x: list, y: list) -> float:
     y = np.asarray(y, dtype=float)
 
     dist = np.sum((x-y)**2)
-    return dist**0.5
+    return np.sqrt(dist)
