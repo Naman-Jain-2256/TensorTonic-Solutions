@@ -13,22 +13,23 @@ This repository contains my personal solutions to these problems, automatically 
 <!-- tensortonic:start -->
 # Naman Jain's TensorTonic Solutions
 
-Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com).
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
 
 <p align="center">
   <img src="https://www.tensortonic.com/api/badge/naman-jain-2256.svg" alt="TensorTonic Verified Solutions" width="100%" />
 </p>
 
-| Problem | Description | Link |
-|---|---|---|
-| Implement Cosine Similarity | Implement cosine similarity from scratch with NumPy. Covers dot products, Euclidean norms and zero-vector handling, with tests in the browser. | https://www.tensortonic.com/problems/cosine-similarity |
-| Implement Dot Product | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. | https://www.tensortonic.com/problems/dot-product |
-| Implement Euclidean Distance | Compute Euclidean distance between equal-length NumPy vectors as the square root of summed squared differences. | https://www.tensortonic.com/problems/euclidean-distance |
-| Make Diagonal Matrix | Construct a square diagonal matrix from a one-dimensional vector while setting every off-diagonal entry to zero. | https://www.tensortonic.com/problems/make-diagonal |
-| Implement Manhattan Distance | Compute Manhattan distance between equal-length vectors by summing absolute coordinate differences. | https://www.tensortonic.com/problems/manhattan-distance |
-| Matrix Trace | Compute the trace of a square matrix by summing its main diagonal entries without changing the input. | https://www.tensortonic.com/problems/matrix-trace |
-| Matrix Transpose | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. | https://www.tensortonic.com/problems/matrix-transpose |
-| Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
+| Problem | Description |
+|---|---|
+| [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement cosine similarity from scratch with NumPy. Covers dot products, Euclidean norms and zero-vector handling, with tests in the browser. |
+| [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
+| [Implement Euclidean Distance](https://www.tensortonic.com/problems/euclidean-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Euclidean distance between equal-length NumPy vectors as the square root of summed squared differences. |
+| [Make Diagonal Matrix](https://www.tensortonic.com/problems/make-diagonal?utm_source=github&utm_medium=community&utm_campaign=solutions) | Construct a square diagonal matrix from a one-dimensional vector while setting every off-diagonal entry to zero. |
+| [Implement Manhattan Distance](https://www.tensortonic.com/problems/manhattan-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Manhattan distance between equal-length vectors by summing absolute coordinate differences. |
+| [Matrix Trace](https://www.tensortonic.com/problems/matrix-trace?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the trace of a square matrix by summing its main diagonal entries without changing the input. |
+| [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
+| [Precision and Recall at K](https://www.tensortonic.com/problems/precision-recall-at-k?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute precision@K and recall@K for recommendation systems by comparing ranked predictions with relevant items, with tests in the browser. |
+| [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 
-View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/naman-jain-2256)
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/naman-jain-2256?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
