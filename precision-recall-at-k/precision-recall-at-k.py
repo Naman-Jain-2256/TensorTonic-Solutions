@@ -4,5 +4,5 @@ def precision_recall_at_k(recommended: list, relevant: list, k: int) -> list[flo
     """
     relevant = list(set(relevant))
 
-    intersection = [ ele for ele in recommended[:k] if ele in relevant]
-    return [len(intersection)/k, len(intersection)/len(relevant)]
+    matched = [ ele for ele in recommended[:k] if ele in relevant]
+    return [len(matched)/k, len(matched)/len(relevant)]
