@@ -6,6 +6,8 @@ def auc(fpr: list, tpr: list) -> float:
     """
     fpr = np.asarray(fpr)
     tpr = np.asarray(tpr)
-    area = np.sum((fpr[1:] - fpr[:-1])*(tpr[1:] + tpr[:-1]))
+    area = 0.0
+    for i in range(len(fpr)-1):
+        area += (fpr[i+1]-fpr[i])*(tpr[i+1]+tpr[i])
 
     return area/2
